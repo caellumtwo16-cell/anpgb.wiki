@@ -1,1 +1,0 @@
-hi i have my patreon account ready now so yeah here is the link     https://patreon.com/thefancrossingguy?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink
